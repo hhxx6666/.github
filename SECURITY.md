@@ -5,7 +5,8 @@
 If you discover a security issue in any `hhxx6666` repository (such as unsafe path handling, credential leakage in reports, local bridge origin bypass, or command injection):
 
 - **Do not** open a public Issue containing exploit details or sensitive data.
-- Report it privately via **GitHub Private Vulnerability Reporting** under the repository's **Security → Advisories → Report a vulnerability** tab (if enabled), or open a brief Issue asking for a private contact channel without disclosing sensitive details.
+- **Preferred**: report it privately via **GitHub Private Vulnerability Reporting** under the repository's **Security → Advisories → Report a vulnerability** tab.
+- **Alternative**: use the maintainer contact channel listed on [github.com/hhxx6666](https://github.com/hhxx6666) (with `[SECURITY]` and the repository name in the subject line), or open a brief Issue requesting a private follow-up without disclosing exploit details.
 
 ## Security baseline across repositories
 
