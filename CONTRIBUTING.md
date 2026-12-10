@@ -12,10 +12,9 @@ Thank you for your interest in contributing to `hhxx6666` projects!
 
 Run the repository's lint and test suites locally:
 
-- **JavaScript / Node.js repositories** (`railtrace`, `tracelab-csv`, `weiqi-ai`, `glanceproof`):
+- **JavaScript / Node.js repositories** (`railtrace`, `tracelab-csv`):
   - `npm run lint`
   - `node --test` (or `npm test`)
-  - For `weiqi-ai`: run `npm run build` and confirm `git diff --exit-code -- index.html`
 - **Python repositories** (`faultreplay-agent`, `upgrade-rehearsal`, `touch-to-act`):
   - `ruff check .` (or the directories configured in CI)
   - `python -m pytest -q` (or `python -m unittest -v` for `touch-to-act`)
